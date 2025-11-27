@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Makeover Artistry Layout </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Lobster&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">    
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=search" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+<style>
+    
+        body{
+font-style:roboto;
+background-color: rgb(231, 193, 183);
+        }
+        nav{
+            width:100%;
+            height:100px;
+            background-color: purple;
+            margin-top: 10px;
+            display:flex;
+            text-align: center;
+            
+             
+        }
+        a{
+            margin-right:10px;
+            padding:5px;
+            color:white;
+            text-decoration: none;
+            word-spacing: 50px;
+            font-size:larger;
+           
+        }
+        nav a {
+            display: block;
+  color: white;
+  text-align: center;
+  justify-content: center;
+  margin top:20px;
+  padding: 14px 16px;
+  text-decoration: none;
+  
+}
+.searchbar{
+    width:350px;
+    height:40px;
+    background-color: rgb(192, 187, 187);
+    color:grey;
+    font-size: larger;
+    font-weight: bolder;
+    border:none;
+    border-radius: 5px;
+}
+.container1{
+    display:flex;
+    max-width:100%;
+    height:300px;
+    border:1px solid black;
+    background-color: rgb(228, 99, 221);
+    grid-template-columns: 800px 200px;
+    column-gap:20px;
+    text-align: center;
+    justify-content:flex-start;
+    
+
+}
+.card1{
+    display:grid;
+    width:1200px;
+    height:300px;
+    background-color: rgb(228, 99, 221);
+    color:white;
+    
+    
+}
+button{
+    width:200px;
+    height:50px;
+    background-color: purple;
+    color:white;
+    font-size: larger;
+    border-radius: 5px;
+}
+@media(min-width:768px) and (max-width:992){
+    .container1{
+        grid-template-columns: 800px 200px;
+        column-gap:10px;
+    }
+}
+.container2{
+    
+    width:100%;
+    height:300px;
+    display:flex;
+    flex-direction: row;
+    column-gap: 10px;
+    margin-bottom: 10px;
+}
+.item1{
+    height:300px;
+    width:300px;
+    background-color: rgb(114, 228, 228);
+    padding:70px;
+    text-align: center;
+    justify-content: center;
+    flex-direction: row;
+}
+.button1{
+    color:black;
+    font-size: larger;
+    font-weight: bolder;
+    background-color: rgb(205, 218, 230);
+}
+.container3{
+    
+    width:100%;
+    height:300px;
+    display:flex;
+    flex-direction: row;
+    column-gap: 10px;
+}
+@media(min-width:768px) and (max-width:992){
+    .container2{
+        grid-template-columns: 300px 300px 300px 300px;
+        column-gap:10px;
+    }
+    .container3{
+        grid-template-columns: 300px 300px 300px 300px;
+        column-gap:10px;
+    }
+}
+.container4{
+    display:flex;
+    max-width:90%;
+    height:300px;
+    border:none;
+    background-color: rgb(228, 99, 221);
+    grid-template-columns: 800px 200px;
+    column-gap:20px;
+    align-items: center;
+    border-radius: 10px;
+    
+
+}
+
+
+</style>
+</head>
+<body>
+    <nav>
+        <img src="logo.png" width="100px" height="100px" alt="logo">
+        <a href="/home">Home</a>
+        <a href="/services">Services</a>
+        <a href="/portfolio">Portfolio</a>
+        <a href="/aboutus">AboutUs</a>
+        <a href="/contact">Contact</a>
+                    <input class="searchbar"  style="text-align: left;" type="text" placeholder="Search">
+        <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" fill="currentColor" class="bi bi-search" viewBox="0 0 16 16">
+  <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"/>
+</svg>
+
+    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#loginModal">Signup</button>
+    <div class="modal fade" id="loginModal">
+ <div class="modal-dialog">
+ <div class="modal-content">
+ <div class="modal-header">
+ <h5 class="modal-title">Login</h5>
+ 
+ <button class="btn-close" data-bs-dismiss="modal"></button>
+ </div>
+ <div class="modal-body">
+ <form>
+ <div class="mb-3">
+ <label class="form-label">Email</label>
+ <input type="email" class="form-control">
+ </div>
+ <div class="mb-3">
+ <label class="form-label">Password</label>
+ <input type="password" class="form-control">
+ </div>
+ </form>
+ </div>
+ <div class="modal-footer">
+ <button class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+ <button class="btn btn-primary">Login</button>
+ </div>
+ </div>
+ </div>
+</nav>
+
+
+ <div class="container1">
+    <div class="card1">
+    <h1>Quality Bridal Makeup & <br> Hair Styling Service</h1>
+    <p>Certified Professionals To cater your Bridal Makeup & Hairstyling needs. </p>
+    <button type="submit" >Request a Quote ></button>
+    </div>
+    <div class="card2">
+ <img src="bride1.png" width="500" height="300" alt="bride image">
+    </div>
+ </div>
+</div>
+
+ <div class="container2">
+    <div class="item1">
+        <svg height="50" width="300">
+  <line x1="10" y1="10" x2="100" y2="10" style="stroke:rgb(17, 13, 13);stroke-width:8" />
+</svg>
+        <h2>BRIDAL <br> MAKEUP</h2>
+        <button class="button1" type="submit">BOOK NOW</button>
+      </div>
+    <div class="item2">
+<img src="bride2.jpeg" width="300" height="300" alt="bride2">
+    </div>
+    <div class="item1">
+        <svg height="50" width="300">
+  <line x1="10" y1="10" x2="100" y2="10" style="stroke:rgb(17, 13, 13);stroke-width:8" />
+</svg>
+        <h2>PARTY <br> MAKEUP</h2>
+        <button class="button1" type="submit">BOOK NOW</button>
+      </div>
+    <div class="item2">
+<img src="party.jpg" width="300" height="300" alt="bride2">
+    </div>
+    </div>
+
+
+    <div class="container3">
+    <div class="item2">
+<img src="hairst.jpg" width="300" height="300" alt="bride2">
+    </div>
+    <div class="item1">
+        <svg height="50" width="300">
+  <line x1="10" y1="10" x2="100" y2="10" style="stroke:rgb(17, 13, 13);stroke-width:8" />
+</svg>
+        <h2>HAIR <br> STYLING</h2>
+        <button class="button1" type="submit">BOOK NOW</button>
+      </div>
+    <div class="item2">
+<img src="saree drap.jpg" width="300" height="300" alt="bride2">
+    </div>
+     <div class="item1">
+        <svg height="50" width="300">
+  <line x1="10" y1="10" x2="100" y2="10" style="stroke:rgb(17, 13, 13);stroke-width:8" />
+</svg>
+<h2>SAREE <br> DRAPING</h2>
+        <button class="button1" type="submit">BOOK NOW</button>
+    </div>
+</div>
+
+<div class="container4">
+    <div class="card3">
+  <img src="why bridal.png" alt="bride image" width="300px" height="300px">
+    </div>
+    <div class="card4">
+        <h2>Why Choose Us?</h2>
+        <ul style="font-size: x-large; font-weight: 400;">
+            <li>Industry Standard Quality Products</li>
+            <li>Bridal Makeup and Hairstyling Services Provided By <br> Friendly Certified Professionals With Advanced Techniques.  </li>
+            <li>Certified Bridal Makeup ANd Hairstyling Professionals <br> At Affordable Budgets.</li>
+        </ul>
+    </div>
+</div>
+    
+             
+             
+
+</body>
+</html>
